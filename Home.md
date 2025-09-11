@@ -1,13 +1,6 @@
 ## K. Zachhuber & R. Jackson Capstone Design Wiki
 
----
-CAPSTONE DESCRIPTION GOES HERE:  
-  
-  
 ### Capstone Topic Ideas  
-
----
-
 Each Topic Choice will contain:
 * Problem Statement
 * Proposed Solution
