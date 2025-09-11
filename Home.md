@@ -14,7 +14,7 @@ Each Topic Choice will contain:
 * Scope
 * References
 
-[Topic Choice 1](google.com)  
-[Topic Choice 2](google.com) 
+[Topic Choice 1](https://github.com/ryanjackson22/CapstoneDesign/wiki/Topic-Choice-1)  
+[Topic Choice 2](https://github.com/ryanjackson22/CapstoneDesign/wiki/Topic-Choice-2) 
 
 --- 
