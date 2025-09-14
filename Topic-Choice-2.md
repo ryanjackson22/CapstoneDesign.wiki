@@ -1,4 +1,3 @@
-# Topic Choice 2
 # Project Vision
 
 ### Problem Statement
