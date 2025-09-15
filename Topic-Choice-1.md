@@ -18,9 +18,13 @@ This ticket would perform the basic analysis applicable to nearly all alerts, su
 * AI Summary of all information present in ticket as well as possible options for moving forward
 
 # Project Scope  
-...  
-...  
-...  
+* Ingest alerts from Wazuh through API key 
+* Parse the alert for source / destination IP, URL, file hashes, email headers, etc.
+* Query tools like WhoIs, VirusTotal for reputation and context for IP, Files, URL's, and Email Domains
+* Based on these results create a criticality score for the ticket and its possible lethality to a system
+* Create an AI summary of the ticket, what has been done, proof / links of all query's or results, any IOC's and the overall threat assessment.
+* Provide reasoning for the threat lethality score within the AI analysis
+* Provide analyst with possible methods of moving forward 
 
 # References  
 1. *reference 1*
