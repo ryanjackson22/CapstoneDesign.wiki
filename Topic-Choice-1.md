@@ -11,8 +11,11 @@ For this project, a large scale company CSOC room would be emulated through the 
 
 This ticket would perform the basic analysis applicable to nearly all alerts, such as:
 * IP Analysis utilizing tools like Whois / VirusTotal
-* PDF / Attachment Analysis
-*
+* PDF / Attachment Hash Analysis
+* Alert Criticality Level
+* URL Scanning
+* Email Domain Analysis
+* AI Summary of all information present in ticket as well as possible options for moving forward
 
 # Project Scope  
 ...  
