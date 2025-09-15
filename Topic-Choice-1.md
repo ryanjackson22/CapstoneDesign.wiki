@@ -27,6 +27,6 @@ This ticket would perform the basic analysis applicable to nearly all alerts, su
 * Provide analyst with possible methods of moving forward 
 
 # References  
-1. *reference 1*
-2. *reference 2*
-3. *reference 3*
+1. [*reference 1*](https://www.radiometeramerica.com/en-us/products/clinical-intelligence/triagego?rdm_source=google_us_triagego&gad_source=1&gad_campaignid=21025912996&gbraid=0AAAAADkH3-O5xhvUTx9-uqaBXynDcGBHZ&gclid=CjwKCAjwz5nGBhBBEiwA-W6XRGaCq59E6k6ZDtoBk0geHwFGK3semo5W_yIrOUIVvNMycT194OlSehoCnCsQAvD_BwE)
+2. [*reference 2*](https://mediacenter.ibm.com/media/What+Is+a+Triage+AI+Agent+Automation++Multi-Agent+Systems+Explained/1_xoz9cskg)
+3. [*reference 3*](https://www.icetana.ai/products/triage-agent)
