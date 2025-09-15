@@ -1,7 +1,8 @@
 # Project Vision
 
 ### Problem Statement
-hello  
+
+With incident response becoming an ever more urgent need for large to medium size companies, constant threat alerts  can bog down and overwhelm security teams. With analysts buried under constant notifications, many of which turning out to be false positives, the triaging process for each alert is slowed down, leaving genuine threats to be unattended for longer.  
 ...  
 ... 
 
