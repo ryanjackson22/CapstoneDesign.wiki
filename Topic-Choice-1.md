@@ -8,8 +8,8 @@ With incident response becoming an ever more urgent need for large to medium siz
 ### Proposed Solution  
 
 For this project, a large scale company CSOC room would be emulated through the use of a XDR / SIEM, like Wazuh, once an alert is generated on a Wazuh agent system, the AI agent would create a ticket within an issue tracking system like Jira. This ticket would perform the basic analysis applicable to nearly all alerts, such as:
-*IP Analysis utilizing tools like Whois / VirusTotal
-*PDF / Attachment Analysis
+*IP Analysis utilizing tools like Whois / VirusTotal*
+*PDF / Attachment Analysis*
 *
 
 # Project Scope  
