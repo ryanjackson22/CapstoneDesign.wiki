@@ -8,6 +8,6 @@ Each Topic Choice will contain:
 * References
 
 [Topic Choice 1](https://github.com/ryanjackson22/CapstoneDesign/wiki/Malware-Behavior-Graph-Generator)  
-[Topic Choice 2](https://github.com/ryanjackson22/CapstoneDesign/wiki/Topic-Choice-2) 
+[Topic Choice 2](https://github.com/ryanjackson22/CapstoneDesign/wiki/Malware-Behavior-Graph-Generator) 
 
 --- 
