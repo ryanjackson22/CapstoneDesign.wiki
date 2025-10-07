@@ -5,3 +5,6 @@
 
 ### Literature Review
 - [[AI Triage Agent Literature Review]]
+
+### Methodology Draft
+- [[Methodology Draft]]
