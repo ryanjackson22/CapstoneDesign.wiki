@@ -1,8 +1,5 @@
-# 🧠 Methodology Draft Outline
+# Methodology Draft
 1. Research Design
-
-Approach:
-Single Case Pretest–Posttest Quasi-Experiment (based on Cook & Campbell framework).
 
 Objective:
 To create an AI Agent designed to streamline the triage process for inbound alerts and threats.
@@ -14,8 +11,6 @@ By automating portions of the triage process, physical analysts can spend less t
 **Hardware & Operating System**
 
 * One Windows Virtual Machine (VM) — potentially two
-
-* (Specify hardware — e.g., HP laptop, 16GB RAM, Intel i7 Processor, etc.)
 
 **Software**
 
@@ -42,9 +37,7 @@ Establish baseline visuals and performance metrics for alert triage prior to imp
 
 ### 4. Treatment Procedures
 **Activity Set Design**
-
-Designed around common Microsoft Teams user behaviors (analogous to behavioral analysis used in social network monitoring such as Instagram).
-Example actions include:
+General Program Activities Include:
 
 * Creating a Jira ticket containing:
 
