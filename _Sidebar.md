@@ -1,4 +1,3 @@
-[[Home]]
 ### Topic
 - [[AI Triage Agent]]
   
@@ -12,5 +11,5 @@
 - [[Progress Report 1]]
   
 ### Depreciated Information
-#### Topics
+#### Alternative Topics
 - [[Malware Behavior Graph Generator]]
