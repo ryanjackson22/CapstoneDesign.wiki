@@ -1,15 +1,13 @@
-### Topic
-- [[AI Triage Agent]]
-  
-### Literature Review
-- [[AI Triage Agent Literature Review]]
+### [[Home]]
 
-### Methodology Draft
-- [[Methodology Draft]]
+### [[Topic: AI Triage Agent]]
+  
+### [[AI Triage Agent Literature Review]]
+
+### [[Methodology Draft]]
 
 ### Progress Reports
-- [[Progress Report 1]]
+- [[Progress Report 10.6 ‐ 10.13]]
   
 ### Depreciated Information
-#### Alternative Topics
-- [[Malware Behavior Graph Generator]]
+#### [[Alternative Topic: Malware Behavior Graph Generator]]
