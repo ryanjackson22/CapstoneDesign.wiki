@@ -10,6 +10,6 @@ This week, Ryan and I continued refining the scope for our Agent project.
 
 
 ## Tasks Moving Forward  
-- Work toward finalizing the project scope  
+- Confirm the project scope as more or less complete  
 - Obtain our assigned network from CyberRange and ensure both Ryan and I have access  
 - Begin outlining our project roadmap once the network becomes accessible
